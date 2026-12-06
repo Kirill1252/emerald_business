@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NORDIC.CRAFT — Послуги для бізнесу та консалтингу</title>
+  <meta name="description" content="Професійні послуги для бізнесу та приватних клієнтів. Чіткі терміни, прозорий прайс та гарантія результату.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Навігація -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">NORDIC<span class="dot">.</span>CRAFT</a>
+      <nav class="nav">
+        <a href="#about">Про нас</a>
+        <a href="#services">Послуги та ціни</a>
+        <a href="#advantages">Переваги</a>
+        <a href="#reviews">Відгуки</a>
+        <a href="#faq">Питання</a>
+      </nav>
+      <div class="header-actions">
+        <a href="tel:+380670000000" class="phone-link">+38 (067) 000-00-00</a>
+        <button type="button" class="btn btn-dark open-modal">Замовити дзвінок</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Головний екран (Hero) -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-main reveal">
+        <span class="badge">Сервіс нового покоління • Працюємо офіційно</span>
+        <h1 class="hero-title">Професійні послуги, які <em>економлять ваш час</em> та гарантують результат</h1>
+        <p class="hero-subtitle">Беремо на себе повний цикл завдань: від первинної консультації до фінальної здачі роботи. Чіткі терміни, прозорий прайс і персональний супровід.</p>
+        <div class="hero-cta-group">
+          <button type="button" class="btn btn-primary btn-lg open-modal">
+            <span>Залишити заявку</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+          <a href="#services" class="btn btn-outline btn-lg">Дивитись прайс</a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric">
+            <strong>7+ років</strong>
+            <span>практичного досвіду</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric">
+            <strong>98%</strong>
+            <span>клієнтів звертаються повторно</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric">
+            <strong>100%</strong>
+            <span>фіксація вартості у договорі</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="visual-card">
+          <img src="image/hero-main.svg" alt="Головне зображення компанії">
+          <div class="floating-card">
+            <span class="fc-tag">Швидкий старт</span>
+            <p class="fc-text">Відповідь менеджера та попередній розрахунок за 10 хвилин</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Блок про компанію (About) -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-image reveal">
+        <img src="image/about-space.svg" alt="Робочий простір та команда">
+      </div>
+      <div class="about-content reveal">
+        <span class="section-eyebrow">Підхід до роботи</span>
+        <h2 class="section-title">Будуємо довгострокову довіру через якість кожної деталі</h2>
+        <p class="text-muted">Ми створили сервіс, у якому клієнту не потрібно контролювати кожен крок. Ви ставите завдання — наша команда пропонує оптимальне рішення, погоджує кошторис і бере відповідальність за підсумковий результат.</p>
+        <p class="text-muted">Використовуємо лише сертифіковані матеріали, сучасне обладнання та перевірені методики, щоб ви отримували стабільно високий рівень обслуговування.</p>
+        <ul class="check-list">
+          <li>Офіційна гарантія на всі виконані роботи та послуги</li>
+          <li>Зручний запис онлайн або оперативний виїзд спеціаліста</li>
+          <li>Гнучкі умови оплати для приватних клієнтів та бізнесу</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Каталог послуг з фільтрацією (Services & Pricing) -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">Каталог рішень</span>
+          <h2 class="section-title">Послуги та орієнтовна вартість</h2>
+        </div>
+        <div class="filter-tabs">
+          <button type="button" class="tab-btn active" data-filter="all">Усі напрямки</button>
+          <button type="button" class="tab-btn" data-filter="basic">Базові послуги</button>
+          <button type="button" class="tab-btn" data-filter="complex">Комплексні рішення</button>
+        </div>
+      </div>
+
+      <div class="services-cards">
+        <article class="service-card" data-category="basic">
+          <div>
+            <div class="sc-top">
+              <span class="sc-tag">Базова послуга</span>
+              <span class="sc-time">1–2 дні</span>
+            </div>
+            <h3 class="sc-title">Експрес-аудит та консультація</h3>
+            <p class="sc-desc">Детальний розбір вашого запиту, покроковий план дій та оцінка бюджету.</p>
+          </div>
+          <div class="sc-bottom">
+            <span class="sc-price">від 900 грн</span>
+            <button type="button" class="btn btn-outline open-modal">Замовити</button>
+          </div>
+        </article>
+        <article class="service-card" data-category="basic">
+          <div>
+            <div class="sc-top">
+              <span class="sc-tag">Популярне</span>
+              <span class="sc-time">2–4 дні</span>
+            </div>
+            <h3 class="sc-title">Стандартне обслуговування</h3>
+            <p class="sc-desc">Виконання основного обсягу робіт за затвердженим регламентом із гарантією.</p>
+          </div>
+          <div class="sc-bottom">
+            <span class="sc-price">від 2 400 грн</span>
+            <button type="button" class="btn btn-outline open-modal">Замовити</button>
+          </div>
+        </article>
+        <article class="service-card" data-category="complex">
+          <div>
+            <div class="sc-top">
+              <span class="sc-tag">Під ключ</span>
+              <span class="sc-time">від 5 днів</span>
+            </div>
+            <h3 class="sc-title">Комплексний супровід проєкту</h3>
+            <p class="sc-desc">Повне ведення задачі персональним менеджером з регулярною звітністю.</p>
+          </div>
+          <div class="sc-bottom">
+            <span class="sc-price">від 5 500 грн</span>
+            <button type="button" class="btn btn-outline open-modal">Замовити</button>
+          </div>
+        </article>
+        <article class="service-card" data-category="basic">
+          <div>
+            <div class="sc-top">
+              <span class="sc-tag">Для бізнесу</span>
+              <span class="sc-time">Щомісяця</span>
+            </div>
+            <h3 class="sc-title">Абонентська підтримка</h3>
+            <p class="sc-desc">Пріоритетне обслуговування та оперативне вирішення поточних завдань.</p>
+          </div>
+          <div class="sc-bottom">
+            <span class="sc-price">від 4 000 грн</span>
+            <button type="button" class="btn btn-outline open-modal">Замовити</button>
+          </div>
+        </article>
+        <article class="service-card" data-category="complex">
+          <div>
+            <div class="sc-top">
+              <span class="sc-tag">Преміум</span>
+              <span class="sc-time">Індивідуально</span>
+            </div>
+            <h3 class="sc-title">Індивідуальне рішення під запит</h3>
+            <p class="sc-desc">Розробка та впровадження персональної стратегії під специфіку вашої компанії.</p>
+          </div>
+          <div class="sc-bottom">
+            <span class="sc-price">від 9 000 грн</span>
+            <button type="button" class="btn btn-outline open-modal">Замовити</button>
+          </div>
+        </article>
+        <article class="service-card" data-category="basic">
+          <div>
+            <div class="sc-top">
+              <span class="sc-tag">Сервіс</span>
+              <span class="sc-time">У день звернення</span>
+            </div>
+            <h3 class="sc-title">Терміновий виїзд спеціаліста</h3>
+            <p class="sc-desc">Оперативне підключення фахівця для вирішення невідкладних питань.</p>
+          </div>
+          <div class="sc-bottom">
+            <span class="sc-price">від 1 500 грн</span>
+            <button type="button" class="btn btn-outline open-modal">Замовити</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Переваги у стилі Bento Grid -->
+  <section class="bento section" id="advantages">
+    <div class="container">
+      <div class="section-header center reveal">
+        <span class="section-eyebrow">Стандарти сервісу</span>
+        <h2 class="section-title">Чому клієнти обирають саме нас</h2>
+      </div>
+
+      <div class="bento-grid">
+        <article class="bento-box bento-dark reveal">
+          <span class="bento-num">01</span>
+          <h3>Прозорий кошторис без прихованих платежів</h3>
+          <p>Усі витрати та обсяг робіт узгоджуються до старту. Ціна не змінюється в процесі виконання завдання.</p>
+        </article>
+
+        <article class="bento-box reveal">
+          <span class="bento-num">02</span>
+          <h3>Пунктуальність та повага до графіка</h3>
+          <p>Приїжджаємо та завершуємо роботу точно у погоджений час. Нагадуємо про візит заздалегідь.</p>
+        </article>
+
+        <article class="bento-box reveal">
+          <span class="bento-num">03</span>
+          <h3>Сертифіковані спеціалісти</h3>
+          <p>Кожен фахівець проходить внутрішню атестацію та регулярно підвищує кваліфікацію.</p>
+        </article>
+
+        <article class="bento-box bento-accent reveal">
+          <span class="bento-num">04</span>
+          <h3>Підтримка та гарантійний супровід</h3>
+          <p>Залишаємося на зв'язку після завершення замовлення, надаємо рекомендації та офіційну гарантію.</p>
+          <button type="button" class="btn btn-dark open-modal">Отримати консультацію</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Відгуки клієнтів -->
+  <section class="reviews section" id="reviews">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">Репутація</span>
+          <h2 class="section-title">Що кажуть наші клієнти</h2>
+        </div>
+        <div class="rating-summary">
+          <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <span>4.9 / 5 на основі реальних звернень</span>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card">
+          <p class="review-text">«Дуже сподобався структурований підхід. Одразу назвали реальну вартість, вклалися в обіцяні терміни без жодних нагадувань.»</p>
+          <div class="review-author">
+            <strong>Олена Савченко</strong>
+            <span>Власниця студії інтер’єру</span>
+          </div>
+        </article>
+        <article class="review-card">
+          <p class="review-text">«Звертаємося вже втретє. Менеджер завжди на зв’язку, документи оформлюють швидко, якість роботи стабільно висока.»</p>
+          <div class="review-author">
+            <strong>Дмитро Мельник</strong>
+            <span>Керівник відділу логістики</span>
+          </div>
+        </article>
+        <article class="review-card">
+          <p class="review-text">«Приємно працювати з командою, яка не просто виконує інструкцію, а підказує, як зробити краще та вигідніше.»</p>
+          <div class="review-author">
+            <strong>Ірина Ковальчук</strong>
+            <span>Приватний підприємець</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Часті запитання (FAQ) -->
+  <section class="faq section" id="faq">
+    <div class="container faq-layout">
+      <div class="faq-info reveal">
+        <span class="section-eyebrow">FAQ</span>
+        <h2 class="section-title">Відповіді на часті запитання</h2>
+        <p class="text-muted">Не знайшли відповідь на своє питання? Напишіть нам — спеціаліст детально проконсультує за 5 хвилин.</p>
+        <button type="button" class="btn btn-primary open-modal">Поставити запитання</button>
+      </div>
+
+      <div class="faq-list reveal">
+        <details open>
+          <summary>Як відбувається розрахунок точної вартості?</summary>
+          <p>Після короткої консультації або огляду завдання ми фіксуємо остаточну вартість у кошторисі. Ви заздалегідь знаєте повну суму до початку робіт.</p>
+        </details>
+        <details>
+          <summary>Чи можна замовити термінове виконання або виїзд сьогодні?</summary>
+          <p>Так, у нас передбачені резервні вікна для термінових замовлень. Уточніть бажаний час при оформленні заявки на сайті.</p>
+        </details>
+        <details>
+          <summary>Чи працюєте ви з юридичними особами та ФОП?</summary>
+          <p>Так, надаємо повний пакет закриваючих документів, рахунок-фактуру та акт виконаних робіт з безготівковою оплатою.</p>
+        </details>
+        <details>
+          <summary>Яка гарантія надається на послуги?</summary>
+          <p>На всі види робіт та сервісного обслуговування діє офіційна гарантія згідно з умовами договору або гарантійного талона.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Заклик до дії (CTA Banner) -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <div class="cta-text">
+          <span class="badge light">Почнемо співпрацю</span>
+          <h2>Готові обговорити ваше завдання та підібрати оптимальне рішення?</h2>
+          <p>Залиште контакти — ми зв'яжемося зручним для вас способом без нав'язливих дзвінків.</p>
+        </div>
+        <div class="cta-action">
+          <button type="button" class="btn btn-accent btn-lg open-modal">
+            <span>Замовити консультацію</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Підвал (Footer) -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="#top" class="logo">NORDIC<span class="dot">.</span>CRAFT</a>
+        <p class="footer-desc">Сучасний стандарт клієнтського сервісу та професійних послуг. Працюємо щодня з 09:00 до 20:00.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Навігація</h4>
+        <a href="#about">Про компанію</a>
+        <a href="#services">Послуги та ціни</a>
+        <a href="#advantages">Переваги</a>
+        <a href="#faq">Часті запитання</a>
+      </div>
+      <div class="footer-col">
+        <h4>Контакти</h4>
+        <a href="tel:+380670000000">+38 (067) 000-00-00</a>
+        <a href="mailto:info@company.ua">info@company.ua</a>
+        <span>м. Дніпро / м. Київ, Центр</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 NORDIC.CRAFT. Усі права захищено.</span>
+      <a href="#top">Нагору &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Модальне вікно швидкої заявки -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Закрити">&times;</button>
+      <span class="section-eyebrow">Онлайн-запис</span>
+      <h3 id="modalTitle">Залишити заявку</h3>
+      <p class="modal-desc">Вкажіть ім'я та номер телефону — менеджер зателефонує протягом 10 хвилин.</p>
+      <form id="orderForm" class="order-form">
+        <div class="form-group">
+          <label for="clientName">Ваше ім'я</label>
+          <input type="text" id="clientName" name="name" required placeholder="Іван Коваленко">
+        </div>
+        <div class="form-group">
+          <label for="clientPhone">Телефон або месенджер</label>
+          <input type="tel" id="clientPhone" name="phone" required placeholder="+38 (0__) ___-__-__">
+        </div>
+        <div class="form-group">
+          <label for="clientNote">Короткий коментар (за бажанням)</label>
+          <textarea id="clientNote" name="note" rows="3" placeholder="Опишіть задачу або зручний час дзвінка"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Надіслати заявку</button>
+      </form>
+      <div class="order-success" id="orderSuccess" hidden>
+        <div class="success-icon">&#10003;</div>
+        <h4>Заявку успішно відправлено!</h4>
+        <p>Дякуємо за звернення. Наш фахівець вже готує відповідь і скоро зв'яжеться з вами.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
